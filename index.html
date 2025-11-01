@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pricing Cards Centered</title>
+<style>
+  /* خلفية عامة داكنة */
+  body, html {
+    height: 100%;
+    margin: 0;
+    background-color: #1a202c;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    direction: ltr; /* اجعله rtl إن أردت */
+  }
+
+  /* حاوية البطاقات */
+  .cards-container {
+    display: flex;
+    gap: 20px;
+  }
+
+  /* تصميم البطاقات */
+  .card {
+    background-color: #2d3748;
+    color: #f7fafc;
+    padding: 30px 25px;
+    border-radius: 8px;
+    width: 260px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+
+  /* تأثير الهوفر */
+  .card:hover {
+    box-shadow: 0 8px 20px rgba(230, 43, 70, 0.75);
+    transform: translateY(-10px);
+  }
+
+  /* العنوان */
+  .card h3 {
+    font-weight: bold;
+    border-bottom: 2px solid #e62b46;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+  }
+
+  /* السعر */
+  .price {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .price small {
+    font-weight: normal;
+    color: #cbd5e0;
+  }
+
+  /* قائمة المميزات */
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+  }
+
+  ul li {
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 15px;
+    color: #e2e8f0;
+  }
+
+  /* نقطة حمراء قبل كل ميزة */
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 6px;
+    height: 6px;
+    background-color: #e62b46;
+    border-radius: 50%;
+  }
+
+  /* زر التسجيل */
+  .btn {
+    background-color: #e62b46;
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #b02133;
+  }
+</style>
+</head>
+<body>
+  <div class="cards-container">
+    <div class="card">
+      <h3>BASIC</h3>
+      <div class="price">$3.95 <small>/ month</small></div>
+      <ul>
+        <li>1 Website</li>
+        <li>1GB Storage</li>
+        <li>Unlimited Bandwidth</li>
+        <li>24/7 Support</li>
+      </ul>
+      <button class="btn">SIGN UP</button>
+    </div>
+    <div class="card">
+      <h3>PREMIUM</h3>
+      <div class="price">$16.95 <small>/ month</small></div>
+      <ul>
+        <li>10 Websites</li>
+        <li>10GB Storage</li>
+        <li>Unlimited Bandwidth</li>
+        <li>24/7 Support</li>
+      </ul>
+      <button class="btn">SIGN UP</button>
+    </div>
+    <div class="card">
+      <h3>ADVANCED</h3>
+      <div class="price">$27.50 <small>/ month</small></div>
+      <ul>
+        <li>Unlimited Websites</li>
+        <li>Unlimited Storage</li>
+        <li>Unlimited Bandwidth</li>
+        <li>24/7 Support</li>
+      </ul>
+      <button class="btn">SIGN UP</button>
+    </div>
+  </div>
+</body>
+</html>
